@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
- I presents on “Characterizing and mitigating the impacts of home and vehicle electrification on distribution grid” and pass my PhD dissertation defense!
+ I presented on “Characterizing and mitigating the impacts of home and vehicle electrification on distribution grid” and passed my PhD dissertation defense!
